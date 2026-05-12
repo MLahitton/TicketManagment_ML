@@ -1,0 +1,11 @@
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\bin\Debug\net10.0\AirlineTicketSystem.Domain.deps.json
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\bin\Debug\net10.0\AirlineTicketSystem.Domain.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\bin\Debug\net10.0\AirlineTicketSystem.Domain.pdb
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.AssemblyInfo.cs
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\refint\AirlineTicketSystem.Domain.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\AirlineTicketSystem.Domain.pdb
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Domain\obj\Debug\net10.0\ref\AirlineTicketSystem.Domain.dll

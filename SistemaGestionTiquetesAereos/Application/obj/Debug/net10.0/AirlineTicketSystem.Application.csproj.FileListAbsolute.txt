@@ -1,0 +1,15 @@
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.csproj.AssemblyReference.cache
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.AssemblyInfoInputs.cache
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.AssemblyInfo.cs
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\bin\Debug\net10.0\AirlineTicketSystem.Application.deps.json
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\bin\Debug\net10.0\AirlineTicketSystem.Application.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\bin\Debug\net10.0\AirlineTicketSystem.Application.pdb
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\bin\Debug\net10.0\AirlineTicketSystem.Domain.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\bin\Debug\net10.0\AirlineTicketSystem.Domain.pdb
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineT.AC88A3F4.Up2Date
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\refint\AirlineTicketSystem.Application.dll
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\AirlineTicketSystem.Application.pdb
+C:\Users\mlahi\Desktop\CSharp\pruebagpt\SistemaGestionTiquetesAereos\Application\obj\Debug\net10.0\ref\AirlineTicketSystem.Application.dll
